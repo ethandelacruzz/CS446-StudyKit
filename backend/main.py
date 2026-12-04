@@ -64,3 +64,16 @@ def process_transcription(job_name):
         "lecture_id": job_name,
         "status": status
     }
+
+        # AWS Lambda entry point
+def lambda_handler(event, context):
+    action = event.get("action")
+
+    if action == "process":
+        return process_lecture(event["key"])
+
+    elif action == "status":
+        return process_transcription(event["lecture_id"])
+
+    else:
+        return {"error": "Invalid action"}
