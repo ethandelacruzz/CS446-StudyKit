@@ -1,3 +1,5 @@
+import re
+import uuid
 import boto3
 import json
 
@@ -16,7 +18,13 @@ def upload_lecture(file_path, file_name):
     s3.upload_file(file_path, BUCKET_NAME, key)
 
     return key
+# Upload lecture bytes 
+def upload_lecture_bytes(file_bytes, file_name):
+    safe_name = re.sub(r"[^A-Za-z0-9._-]", "_", file_name)
+    key = f"lectures/{uuid.uuid4().hex[:8]}_{safe_name}"
 
+    s3.put_object(Bucket = BUCKET_NAME, Key = key, Body=file_bytes)
+    return key
 
 # retrieve lecture file from S3
 def get_lecture(key):
