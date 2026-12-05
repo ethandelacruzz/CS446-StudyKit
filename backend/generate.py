@@ -10,7 +10,7 @@ bedrock = boto3.client(
 )
 
 MODEL_ID = "amazon.nova-micro-v1:0"  # text only model, very low cost
-MAX_CHARS = 200_000  # cap lecture text sent to the model
+MAX_CHARS = 50_000  # cap lecture text sent to the model
 
 SYSTEM_PROMPT = (
     "You are a study assistant. You respond with valid JSON only: "
@@ -100,14 +100,4 @@ def generate_study_pack(lecture_text):
     raise ValueError(f"Model did not return valid JSON: {last_error}")
 
 
-# executed when running generate.py directly
-if __name__ == "__main__":
-    lecture = """
-    Cloud computing provides computing resources over
-    the internet. Amazon S3 provides object storage.
-    AWS Lambda allows developers to execute code
-    without managing servers. Amazon EC2 provides
-    virtual machines in the cloud.
-    """
 
-    print(json.dumps(generate_study_pack(lecture), indent=2))

@@ -7,8 +7,36 @@ sys.path.append(str(Path(__file__).resolve().parent.parent))
 
 import streamlit as st
 
+import boto3
+import json
+from botocore.config import Config
+
 from backend.storage import upload_lecture_bytes
-from backend.main import process_lecture, process_transcription
+
+# create client to communicate with AWS Lambda
+lambda_client = boto3.client(
+    "lambda",
+    region_name="us-east-1",
+    config=Config(read_timeout=130)
+)
+
+# invoke backend Lambda function
+def invoke_backend(event):
+    response = lambda_client.invoke(
+        FunctionName="StudyKit-Backend",
+        InvocationType="RequestResponse",
+        Payload=json.dumps(event).encode("utf-8")
+    )
+
+    result = json.loads(response["Payload"].read())
+
+    if response.get("FunctionError"):
+        raise RuntimeError(result.get("errorMessage", "Lambda failed"))
+
+    if "error" in result:
+        raise RuntimeError(result["error"])
+
+    return result
 
 POLL_SECONDS = 5
 TIMEOUT_SECONDS = 15 * 60
@@ -36,22 +64,35 @@ st.title("StudyKit")
 st.write("Upload a lecture recording or PDF slides. You get a summary, flashcards and a quiz.")
 
 
+# upload lecture and process through Lambda
 def run_pipeline(file_name, file_bytes):
-    """Upload to S3, then process. PDFs finish right away; audio gets polled."""
     key = upload_lecture_bytes(file_bytes, file_name)
-    result = process_lecture(key)
 
-    if "study_pack" in result:  # pdf, already done
+    result = invoke_backend({
+        "action": "process",
+        "key": key
+    })
+
+    # PDF processing completed
+    if "study_pack" in result:
         return result
 
+    # check audio transcription status
     job_name = result["lecture_id"]
     start = time.time()
+
     while time.time() - start < TIMEOUT_SECONDS:
-        result = process_transcription(job_name)
+        result = invoke_backend({
+            "action": "status",
+            "lecture_id": job_name
+        })
+
         if "study_pack" in result:
             return result
+
         if result["status"] == "FAILED":
             raise RuntimeError("Transcribe could not process this file.")
+
         time.sleep(POLL_SECONDS)
 
     raise TimeoutError("Transcription took too long. Try a shorter recording.")
