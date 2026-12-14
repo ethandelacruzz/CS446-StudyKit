@@ -1,0 +1,309 @@
+
+Token limit: 3000
+Run: 1
+Latency: 3.0634 seconds
+Input tokens: 524
+Output tokens: 614
+Stop reason: end_turn
+{
+  "summary": "• Family separation can lead to emotional trauma, disrupt family structure, and contribute to behavioral issues in children.\n• The prolonged separation of parents from their children results in emotional distress that outweighs the potential of a better future.\n• Children may struggle to understand the reasons behind family separation, leading to confusion and anger.\n• The absence of a parent can have long-lasting effects, persisting into adolescence.\n• The emotional impact of family separation can be severe and enduring.",
+  "flashcards": [
+    {"front": "Enrique’s Journey", "back": "A novel about Enrique’s journey to reunite with his mother in the United States."},
+    {"front": "Family Separation", "back": "The act of parents leaving their children to provide a better future."},
+    {"front": "Emotional Trauma", "back": "The long-term psychological impact of family separation on children."},
+    {"front": "Disrupted Family Structure", "back": "The breakdown of family bonds due to separation."},
+    {"front": "Behavioral Issues", "back": "Problems in children’s behavior resulting from family separation."}
+  ],
+  "quiz": [
+    {
+      "question": "What is one consequence of family separation?",
+      "options": ["Opportunity", "Emotional trauma", "Better future", "Family reunion"],
+      "answer": "Emotional trauma",
+      "explanation": "Family separation can lead to emotional trauma, disrupting family bonds and causing long-term psychological effects."
+    },
+    {
+      "question": "Why did Enrique’s mother leave him?",
+      "options": ["To provide a better future", "For education", "To travel", "For work"],
+      "answer": "To provide a better future",
+      "explanation": "Enrique’s mother left to provide a better future for her family due to extreme poverty."
+    },
+    {
+      "question": "What emotion does Enrique develop as he grows older?",
+      "options": ["Happiness", "Anger", "Relief", "Indifference"],
+      "answer": "Anger",
+      "explanation": "Enrique develops feelings of anger and resentment as he grows older due to his mother’s absence."
+    },
+    {
+      "question": "What does prolonged family separation result in?",
+      "options": ["Success", "Emotional distress", "Joy", "Harmony"],
+      "answer": "Emotional distress",
+      "explanation": "Prolonged family separation results in emotional distress that can outweigh the potential benefits of a better future."
+    },
+    {
+      "question": "What does Belky experience due to her mother’s absence?",
+      "options": ["Happiness", "Anger", "Emotional trauma", "Relief"],
+      "answer": "Emotional trauma",
+      "explanation": "Belky, like Enrique, experiences emotional trauma due to the absence of her mother."
+    }
+  ]
+}
+
+Token limit: 3000
+Run: 2
+Latency: 1.8609 seconds
+Input tokens: 524
+Output tokens: 618
+Stop reason: end_turn
+{
+  "summary": "• The novel, Enrique’s Journey, discusses the hardships of family separation.\n• Immigrants leave their home country for better opportunities in the United States.\n• Family separation can result in emotional trauma, disrupt family structure, and cause behavioral issues in children.\n• Prolonged separation can lead to emotional distress that outweighs the potential benefits.\n• The absence of a parent can cause long-term emotional trauma and anger in children.",
+  "flashcards": [
+    {
+      "front": "Enrique’s Journey",
+      "back": "A novel about the hardships faced by Enrique as he travels to reunite with his mother."
+    },
+    {
+      "front": "Family Separation",
+      "back": "The act of parents leaving their children to provide better opportunities."
+    },
+    {
+      "front": "Emotional Trauma",
+      "back": "The long-term psychological impact of prolonged separation from a parent."
+    },
+    {
+      "front": "Disrupted Family Structure",
+      "back": "The breakdown of family bonds due to separation."
+    },
+    {
+      "front": "Behavioral Issues",
+      "back": "Problems in behavior that can arise from family separation."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "What is the main theme of Enrique’s Journey?",
+      "options": ["Family Separation", "Economic Opportunity", "Childhood Education", "Cultural Heritage"],
+      "answer": "Family Separation",
+      "explanation": "The main theme of the novel is the hardships faced due to family separation."
+    },
+    {
+      "question": "Why did Enrique’s mother leave him?",
+      "options": ["To provide a better future", "To pursue education", "To join a new job", "To escape danger"],
+      "answer": "To provide a better future",
+      "explanation": "Enrique’s mother left to provide a better future for her family due to extreme poverty."
+    },
+    {
+      "question": "What emotional impact does family separation have on children?",
+      "options": ["Happiness", "Emotional Trauma", "Relief", "Indifference"],
+      "answer": "Emotional Trauma",
+      "explanation": "Family separation can result in serious emotional trauma for children."
+    },
+    {
+      "question": "What does prolonged family separation lead to?",
+      "options": ["Better family structure", "Behavioral issues", "Stronger family bonds", "No impact"],
+      "answer": "Behavioral issues",
+      "explanation": "Prolonged family separation can contribute to behavioral issues in children."
+    },
+    {
+      "question": "How does Enrique feel about his mother’s absence?",
+      "options": ["Indifference", "Anger", "Happiness", "Relief"],
+      "answer": "Anger",
+      "explanation": "Enrique develops feelings of anger and resentment towards his mother’s absence."
+    }
+  ]
+}
+
+Token limit: 3000
+Run: 3
+Latency: 1.8374 seconds
+Input tokens: 524
+Output tokens: 617
+Stop reason: end_turn
+{
+  "summary": "• The novel, Enrique’s Journey, discusses the hardships faced by Enrique in traveling to reunite with his mother.\n• Family separation can result in emotional trauma, disrupt family structure, and contribute to behavioral issues in children.\n• The prolonged separation of parents from their children leads to emotional distress.\n• Enrique’s journey highlights the long-term emotional impact of parental absence.\n• Belky, Enrique’s sister, also struggles with the consequences of her mother’s absence.",
+  "flashcards": [
+    {"front": "Enrique’s Journey", "back": "A novel about Enrique’s journey to reunite with his mother in the United States."},
+    {"front": "Family Separation", "back": "The act of parents leaving their children to provide a better future."},
+    {"front": "Emotional Trauma", "back": "The long-term psychological impact of prolonged separation from a parent."},
+    {"front": "Disrupted Family Structure", "back": "The breakdown of family dynamics due to separation."},
+    {"front": "Behavioral Issues", "back": "Problems in children’s behavior resulting from family separation."}
+  ],
+  "quiz": [
+    {
+      "question": "What is the main theme of Enrique’s Journey?",
+      "options": ["Family separation", "Wealth in Mexico", "Education in the United States", "Friendship"],
+      "answer": "Family separation",
+      "explanation": "The main theme of the novel is the hardships faced due to family separation."
+    },
+    {
+      "question": "What impact does prolonged family separation have on children?",
+      "options": ["Increased happiness", "Emotional trauma", "Better academic performance", "Enhanced social skills"],
+      "answer": "Emotional trauma",
+      "explanation": "Prolonged family separation results in emotional distress and trauma in children."
+    },
+    {
+      "question": "What does Enrique feel about his mother’s decision to leave?",
+      "options": ["Gratitude", "Anger", "Indifference", "Happiness"],
+      "answer": "Anger",
+      "explanation": "Enrique develops feelings of anger and resentment towards his mother’s decision to leave."
+    },
+    {
+      "question": "How does Belky deal with her mother’s absence?",
+      "options": ["She ignores it", "She struggles with it", "She embraces it", "She finds a new family"],
+      "answer": "She struggles with it",
+      "explanation": "Belky also has trouble dealing with the consequences of her mother’s absence."
+    },
+    {
+      "question": "What is a long-term effect of family separation?",
+      "options": ["Better future", "Emotional trauma", "Increased wealth", "Stronger friendships"],
+      "answer": "Emotional trauma",
+      "explanation": "Family separation can lead to long-term emotional trauma."
+    }
+  ]
+}
+
+Token limit: 2048
+Run: 1
+Latency: 2.2638 seconds
+Input tokens: 524
+Output tokens: 629
+Stop reason: end_turn
+{
+  "summary": "• The novel, Enrique’s Journey, discusses the hardships faced by Enrique in traveling to reunite with his mother.\n• Family separation often results in emotional trauma, disrupts family structure, and can lead to behavioral issues in children.\n• The prolonged absence of a parent can cause long-lasting emotional distress.\n• Enrique’s journey highlights the difficulty children face in understanding and coping with parental absence.\n• The absence of a parent can lead to anger, resentment, and emotional trauma that persists into adolescence.",
+  "flashcards": [
+    {"front": "Enrique’s Journey", "back": "A novel about Enrique’s journey to reunite with his mother in the United States."},
+    {"front": "Family Separation", "back": "The act of parents leaving their children, often for economic reasons."},
+    {"front": "Emotional Trauma", "back": "Long-lasting psychological damage caused by distressing events."},
+    {"front": "Disrupted Family Structure", "back": "The breakdown of family bonds due to separation."},
+    {"front": "Behavioral Issues", "back": "Problems in behavior that can arise from family separation."}
+  ],
+  "quiz": [
+    {
+      "question": "What is the main theme of Enrique’s Journey?",
+      "options": ["Family separation", "Economic prosperity", "Childhood education", "Travel adventures"],
+      "answer": "Family separation",
+      "explanation": "The main theme of Enrique’s Journey is the hardships faced due to family separation."
+    },
+    {
+      "question": "What impact does prolonged family separation have on children?",
+      "options": ["Emotional trauma", "Improved behavior", "Enhanced education", "Increased happiness"],
+      "answer": "Emotional trauma",
+      "explanation": "Prolonged family separation can result in serious emotional trauma for children."
+    },
+    {
+      "question": "How does Enrique feel about his mother’s decision to leave?",
+      "options": ["Anger and resentment", "Happiness and gratitude", "Indifference", "Fear and anxiety"],
+      "answer": "Anger and resentment",
+      "explanation": "Enrique develops feelings of anger and resentment as he grows up due to his mother’s absence."
+    },
+    {
+      "question": "What does the absence of a parent lead to in children?",
+      "options": ["Short-term distress", "Long-lasting emotional trauma", "No impact", "Immediate happiness"],
+      "answer": "Long-lasting emotional trauma",
+      "explanation": "The absence of a parent can lead to long-lasting emotional trauma that persists into adolescence."
+    },
+    {
+      "question": "What is one of the consequences of family separation?",
+      "options": ["Better family structure", "Behavioral issues", "Increased family income", "Improved child understanding"],
+      "answer": "Behavioral issues",
+      "explanation": "Family separation can contribute to behavioral issues in children."
+    }
+  ]
+}
+
+Token limit: 2048
+Run: 2
+Latency: 1.9005 seconds
+Input tokens: 524
+Output tokens: 627
+Stop reason: end_turn
+{
+  "summary": "• The novel, Enrique’s Journey, discusses the hardships faced by Enrique as he travels to reunite with his mother.\n• Family separation can result in emotional trauma, disrupt family structure, and contribute to behavioral issues in children.\n• The prolonged separation of parents from their children leads to emotional distress.\n• Enrique’s confusion and anger towards his mother’s absence demonstrate the long-term effects of family separation.\n• The absence of a parent can cause serious emotional trauma that persists throughout adolescence.",
+  "flashcards": [
+    {"front": "Enrique’s Journey", "back": "A novel about Enrique’s journey to reunite with his mother in the United States."},
+    {"front": "Family Separation", "back": "The act of parents leaving their children, often for economic reasons."},
+    {"front": "Emotional Trauma", "back": "The psychological impact of a deeply distressing or overwhelming event."},
+    {"front": "Disrupted Family Structure", "back": "The breakdown of a family’s usual roles and relationships due to separation."},
+    {"front": "Behavioral Issues", "back": "Problems in a child’s conduct or behavior that may arise from family separation."}
+  ],
+  "quiz": [
+    {
+      "question": "What is the main theme of Enrique’s Journey?",
+      "options": ["Economic prosperity", "Family separation", "Childhood education", "Travel adventures"],
+      "answer": "family separation",
+      "explanation": "The main theme of Enrique’s Journey is the hardships faced due to family separation."
+    },
+    {
+      "question": "What emotional impact does family separation have on children?",
+      "options": ["Happiness", "Emotional trauma", "No impact", "Joyful reunion"],
+      "answer": "emotional trauma",
+      "explanation": "Family separation often results in emotional trauma for children."
+    },
+    {
+      "question": "How does Enrique feel about his mother’s decision to leave?",
+      "options": ["Gratitude", "Anger and resentment", "Indifference", "Happiness"],
+      "answer": "anger and resentment",
+      "explanation": "Enrique develops feelings of anger and resentment towards his mother’s decision to leave."
+    },
+    {
+      "question": "What long-term effect does family separation have on children?",
+      "options": ["Short-lived effects", "No long-term effects", "Emotional trauma", "Improved behavior"],
+      "answer": "emotional trauma",
+      "explanation": "The long-term effect of family separation is emotional trauma that persists over time."
+    },
+    {
+      "question": "What does Belky experience due to her mother’s absence?",
+      "options": ["Happiness", "Emotional distress", "No impact", "Joyful reunion"],
+      "answer": "emotional distress",
+      "explanation": "Belky experiences emotional distress due to her mother’s absence."
+    }
+  ]
+}
+
+Token limit: 2048
+Run: 3
+Latency: 1.8259 seconds
+Input tokens: 524
+Output tokens: 610
+Stop reason: end_turn
+{
+  "summary": "• The novel, Enrique’s Journey, discusses the hardships faced by Enrique in traveling to reunite with his mother.\n• Family separation can result in emotional trauma, disrupt family structure, and contribute to behavioral issues in children.\n• The prolonged separation of parents from their children results in emotional distress.\n• Enrique’s journey highlights the long-term emotional impact of parental absence.\n• Belky, Enrique’s sister, also struggles with the consequences of her mother’s absence.",
+  "flashcards": [
+    {"front": "Enrique’s Journey", "back": "A novel about Enrique’s journey to reunite with his mother in the United States."},
+    {"front": "Family Separation", "back": "The act of parents leaving their children to provide a better future."},
+    {"front": "Emotional Trauma", "back": "The long-lasting psychological impact of separation from a parent."},
+    {"front": "Behavioral Issues", "back": "Problems in behavior that can arise from family separation."},
+    {"front": "Social and Economic Factors", "back": "The reasons that drive families to separate in search of better opportunities."}
+  ],
+  "quiz": [
+    {
+      "question": "What is the main theme of Enrique’s Journey?",
+      "options": ["Family separation", "Immigration", "Poverty", "Friendship"],
+      "answer": "Family separation",
+      "explanation": "The main theme of the novel is the hardships faced due to family separation."
+    },
+    {
+      "question": "What emotional impact does prolonged family separation have on children?",
+      "options": ["Happiness", "Emotional trauma", "Resentment", "Joy"],
+      "answer": "Emotional trauma",
+      "explanation": "Prolonged family separation results in emotional distress and trauma in children."
+    },
+    {
+      "question": "What does Enrique feel about his mother’s decision to leave?",
+      "options": ["Gratitude", "Anger", "Indifference", "Love"],
+      "answer": "Anger",
+      "explanation": "Enrique develops feelings of anger and resentment towards his mother’s decision to leave."
+    },
+    {
+      "question": "What is one of the consequences of family separation?",
+      "options": ["Better education", "Disrupted family structure", "Increased income", "Stronger friendships"],
+      "answer": "Disrupted family structure",
+      "explanation": "Family separation disrupts the family structure and can lead to various negative outcomes."
+    },
+    {
+      "question": "What does Belky struggle with due to her mother’s absence?",
+      "options": ["Academic success", "Emotional distress", "Career achievements", "Social acceptance"],
+      "answer": "Emotional distress",
+      "explanation": "Belky also experiences emotional distress due to the absence of her mother."
+    }
+  ]
+}
